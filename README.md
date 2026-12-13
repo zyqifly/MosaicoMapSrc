@@ -43,9 +43,20 @@ https://raw.githubusercontent.com/zyqifly/MosaicoMapSrc/main/maps/hd/14/{x}/{y}.
 
 `map.pak` 与 `index.bin` 必须配套；`meta.bin`/`meta.json` 决定块坐标原点（x0=26209, y0=13072, zoom=15, radius=142）。
 
+## Gitee 分片下载（绕开大文件 403）
+
+Gitee raw 对匿名下载的大文件返回 403（实测 19.6 MB 的 `map.pak` 被拦，140 KB 的 `index.bin` 正常）。所以 `maps/compact/parts/` 里放了 `map.pak` 的 2 MiB 切片，每片都能直接取：
+
+```
+https://gitee.com/zyqi_fly/mosaico-map-src/raw/main/maps/compact/parts/map.pak.part00 … part09
+https://gitee.com/zyqi_fly/mosaico-map-src/raw/main/maps/compact/parts/manifest.json
+```
+
+`manifest.json` 给出总长度 19,646,597、SHA-256 `1c5724a4…fd117c`、每片字节数和 `index.bin` 的校验值。板子按 `part00…part09` 顺序拼接后必须核 SHA-256，通过就等价于整包 `map.pak`。
+
 ## 镜像
 
-Gitee 同步仓：`https://gitee.com/zyqifly/MosaicoMapSrc`
+Gitee 同步仓：`https://gitee.com/zyqi_fly/mosaico-map-src`
 
 ## 局限
 

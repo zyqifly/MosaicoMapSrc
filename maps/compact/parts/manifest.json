@@ -1,0 +1,53 @@
+{
+  "file": "map.pak",
+  "bytes": 19646597,
+  "sha256": "1c5724a410900d4825b4c64ba67638a954f5991c0914b046f0777061a2fd117c",
+  "chunk_bytes": 2097152,
+  "chunk_count": 10,
+  "index": "index.bin",
+  "index_bytes": 140128,
+  "index_sha256": "d091c817fa299b3a67f638c20c55efcc710b59f9a4bcfd91654f2bfab2d01dcb",
+  "base_url": "https://gitee.com/zyqi_fly/mosaico-map-src/raw/main/maps/compact/parts",
+  "parts": [
+    {
+      "name": "map.pak.part00",
+      "bytes": 2097152
+    },
+    {
+      "name": "map.pak.part01",
+      "bytes": 2097152
+    },
+    {
+      "name": "map.pak.part02",
+      "bytes": 2097152
+    },
+    {
+      "name": "map.pak.part03",
+      "bytes": 2097152
+    },
+    {
+      "name": "map.pak.part04",
+      "bytes": 2097152
+    },
+    {
+      "name": "map.pak.part05",
+      "bytes": 2097152
+    },
+    {
+      "name": "map.pak.part06",
+      "bytes": 2097152
+    },
+    {
+      "name": "map.pak.part07",
+      "bytes": 2097152
+    },
+    {
+      "name": "map.pak.part08",
+      "bytes": 2097152
+    },
+    {
+      "name": "map.pak.part09",
+      "bytes": 772229
+    }
+  ]
+}
