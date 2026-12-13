@@ -1,2 +1,6 @@
-# Auto detect text files and perform LF normalization
+# 地图瓦片与 pak 一律按二进制处理，避免任何换行归一化
 * text=auto
+*.png binary
+*.pak binary
+*.bin binary
+*.json -text
