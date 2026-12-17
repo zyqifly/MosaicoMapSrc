@@ -12,6 +12,7 @@ Mosaico 户外轨迹板（ESP32-S3 / 480×480）的**等高线底图**资源库�
 |---|---|---|
 | `maps/compact/` | 上板用的单文件打包版：`map.pak` 18.7 MB + `index.bin` + `meta.bin` + `meta.json` | 18.9 MB |
 | `maps/hd/` | 高清散瓦片：z14/z15，2× 超采样 + 32 色抗锯齿，按需逐块取 | 80.5 MB |
+| `dota_grid_voice/` | DotaGridVoice 单英雄资源包：110 个 `.dgpack`（头像+ADPCM 原声）+ `index.json` | 49.4 MB |
 
 瓦片为标准 XYZ：`{z}/{x}/{y}.png`，z14 概览（约 2 km/块，1800 块），z15 主视图（约 1 km/块，6958 块）。
 
@@ -53,6 +54,17 @@ https://gitee.com/zyqi_fly/mosaico-map-src/raw/main/maps/compact/parts/manifest.
 ```
 
 `manifest.json` 给出总长度 19,646,597、SHA-256 `1c5724a4…fd117c`、每片字节数和 `index.bin` 的校验值。板子按 `part00…part09` 顺序拼接后必须核 SHA-256，通过就等价于整包 `map.pak`。
+
+## DotaGridVoice 英雄资源
+
+目录 `dota_grid_voice/`，按英雄单独下载，删除即回收空间：
+
+```
+https://gitee.com/zyqi_fly/mosaico-map-src/raw/main/dota_grid_voice/index.json
+https://gitee.com/zyqi_fly/mosaico-map-src/raw/main/dota_grid_voice/packs/<英雄ID>.dgpack
+```
+
+GitHub 备选前缀：`https://raw.githubusercontent.com/zyqifly/MosaicoMapSrc/main/dota_grid_voice/`
 
 ## 镜像
 
