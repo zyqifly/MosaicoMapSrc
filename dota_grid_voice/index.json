@@ -1,14 +1,15 @@
 {
   "format": "dota-grid-voice-index",
   "version": 1,
-  "generated": "2026-12-17T16:24:00Z",
+  "generated": "2026-12-19T10:07:59Z",
   "pack_format": {
     "magic": "DGPK",
     "version": 1,
     "header_size": 64,
     "sample_rate": 22050,
     "codec": "ima-adpcm-4bit",
-    "avatar_size": 180
+    "avatar_size": 180,
+    "avatar_codec": "jpeg"
   },
   "base_urls": {
     "gitee": "https://gitee.com/zyqi_fly/mosaico-map-src/raw/main/dota_grid_voice",
@@ -16,7 +17,7 @@
   },
   "hero_count": 110,
   "total_clips": 1909,
-  "total_pack_bytes": 51775081,
+  "total_pack_bytes": 44399904,
   "heroes": [
     {
       "id": "E002",
@@ -24,10 +25,10 @@
       "proper": "剃刀,剃刀,剃刀,剃刀,剃刀,剃刀,剃刀,吉列",
       "sound": "Necromancer",
       "clips": 18,
-      "duration_ms": 40399,
+      "duration_ms": 39496,
       "pack": "packs/E002.dgpack",
-      "size": 496993,
-      "sha256": "1fbba714a2e6ec7c650adce5b722e8882c560b9a4392aa902c7e0fd4ee0dcc68",
+      "size": 444163,
+      "sha256": "c808bd4b4820d92d0cce239564c1cf5cbd93fc0bef8e48f3224faf9364a8291d",
       "builtin": false
     },
     {
@@ -36,10 +37,10 @@
       "proper": "克林克兹,克林克兹,克林克兹,克林克兹,克林克兹,克林克兹,克林克兹,克林克兹．伊斯特伍德",
       "sound": "SkeletonArcher",
       "clips": 10,
-      "duration_ms": 19697,
+      "duration_ms": 18810,
       "pack": "packs/E004.dgpack",
-      "size": 275724,
-      "sha256": "3bba8d0c5f9b13e6166ef2bca224a818ef07daa3154fb0ddd3a2f832eb20b2f5",
+      "size": 196358,
+      "sha256": "566432fef2f28f73bfc3629e7e6f61fd3705011a6385832a0abd3f47a4d0d841",
       "builtin": false
     },
     {
@@ -48,10 +49,10 @@
       "proper": "露娜．月痕",
       "sound": "Naisha",
       "clips": 18,
-      "duration_ms": 38067,
+      "duration_ms": 36805,
       "pack": "packs/E005.dgpack",
-      "size": 470407,
-      "sha256": "405c4dfc376335bd1a24ed72248c879185eaf5d593189746f419954c72aca6fb",
+      "size": 413813,
+      "sha256": "a7eb81685c6c808b89bd21a33fcbc8da9046091092be42c1efc77076321c1f34",
       "builtin": false
     },
     {
@@ -60,10 +61,10 @@
       "proper": "杰奇洛,杰奇洛,杰奇洛,杰奇洛,双截龙,杰奇洛",
       "sound": "Chimaera",
       "clips": 13,
-      "duration_ms": 25424,
+      "duration_ms": 25127,
       "pack": "packs/E00P.dgpack",
-      "size": 334086,
-      "sha256": "44941bd9e5ac9bb94c2c88c1ee4e26007decc2e82208b8d820267c3fbbb978ff",
+      "size": 285884,
+      "sha256": "6f85941308be9f42045f7030b82dab297d926bd4fc16e13a406d661840d91232",
       "builtin": false
     },
     {
@@ -72,10 +73,10 @@
       "proper": "沃金,沃金,沃金,沃金,沃金,沃金,沃金,沃金,沃金,|c00FFFF00Moose|r",
       "sound": "WitchDoctor",
       "clips": 19,
-      "duration_ms": 39538,
+      "duration_ms": 39147,
       "pack": "packs/E01A.dgpack",
-      "size": 487869,
-      "sha256": "50f7c31f9a5880d8f5084d27bebd69844efdaa6b14c9c3cf97aaff0ba91da44d",
+      "size": 439987,
+      "sha256": "0e4f55755b5a3fc011a213e0d00a2f20b79abe8bc13016f6f10f1ea31502c292",
       "builtin": false
     },
     {
@@ -84,10 +85,10 @@
       "proper": "墨丘利,墨丘利,墨丘利,墨丘利,墨丘利,墨丘利,墨丘利,墨丘利,墨丘利,墨丘利,墨丘利,|c00FFFF00qwerty-|r",
       "sound": "Vengeance",
       "clips": 12,
-      "duration_ms": 14267,
+      "duration_ms": 13950,
       "pack": "packs/E01B.dgpack",
-      "size": 208086,
-      "sha256": "74bfac360b16587afcd75302ad1542f5ddcb0e3dae93abbf0bb6fd44229fdfc9",
+      "size": 112022,
+      "sha256": "c56e22fb7cf1a2e5ece85e7d07646e93e1f7463d6192a3064a14caf70c2887c6",
       "builtin": false
     },
     {
@@ -96,10 +97,10 @@
       "proper": "戴蒙．莱尼克",
       "sound": "ShamanX",
       "clips": 15,
-      "duration_ms": 50568,
+      "duration_ms": 47593,
       "pack": "packs/E01C.dgpack",
-      "size": 605065,
-      "sha256": "92a8e25b179e7ff2b692a3bd91db7aff184b7ec97c22f9bdb8f12f83137b3c24",
+      "size": 476229,
+      "sha256": "37e5995dac040954f7bb2ee81fed24f7378ca9ccda4596ad17d0c6f7c08d39df",
       "builtin": false
     },
     {
@@ -108,10 +109,10 @@
       "proper": "拉娜娅",
       "sound": "Maiev",
       "clips": 20,
-      "duration_ms": 40956,
+      "duration_ms": 40196,
       "pack": "packs/E01Y.dgpack",
-      "size": 488437,
-      "sha256": "d5840b4832d65f68a2230a3902f7c980d2833395d0360219404cb1bea30826b4",
+      "size": 449534,
+      "sha256": "1751706bc9ace7fa16d8a1b66e705fc23fc53703dc43e3a2c762608ec9436f87",
       "builtin": false
     },
     {
@@ -120,10 +121,10 @@
       "proper": "伊卡洛斯",
       "sound": "Phoenix",
       "clips": 12,
-      "duration_ms": 24374,
+      "duration_ms": 24041,
       "pack": "packs/E02F.dgpack",
-      "size": 318827,
-      "sha256": "df42e639141be25a49358d17a1504fc11fb279f5c9325650a12c09c3fed672dc",
+      "size": 145431,
+      "sha256": "2f32a929f1930c8d0a7b6f0ed7c38cc2e1c04304e3fb99d6c7fb3a4a779e40a2",
       "builtin": false
     },
     {
@@ -132,10 +133,10 @@
       "proper": "艾瑞达,艾瑞达,艾瑞达,艾瑞达,艾瑞达,艾瑞达,艾瑞达,艾瑞达,吉比特",
       "sound": "Acolyte",
       "clips": 22,
-      "duration_ms": 50309,
+      "duration_ms": 48738,
       "pack": "packs/E02H.dgpack",
-      "size": 615669,
-      "sha256": "2b2d6446437f5e6e55cd621979932e0cc09175950ef2a8d8633351bb2b69ff31",
+      "size": 547743,
+      "sha256": "7c1be1c11d8092d953ea50f6ee2bd01ff647cc0ebae93d8265bc8ccc9fd8c1b8",
       "builtin": false
     },
     {
@@ -144,10 +145,10 @@
       "proper": "尤弥尔",
       "sound": "HeroPaladin",
       "clips": 19,
-      "duration_ms": 38535,
+      "duration_ms": 37997,
       "pack": "packs/E02I.dgpack",
-      "size": 478507,
-      "sha256": "de05fbba0c625977e539aecd671cda988914bf8a941ea255b61ed95fc3b3e3a4",
+      "size": 427786,
+      "sha256": "d5d0cd62df7b0e3aa6479ddcef871f79d9635a8101e4ae13f5a0de462dd9ecd2",
       "builtin": false
     },
     {
@@ -156,10 +157,10 @@
       "proper": "萨尔",
       "sound": "Thrall",
       "clips": 17,
-      "duration_ms": 31547,
+      "duration_ms": 30206,
       "pack": "packs/E02J.dgpack",
-      "size": 399522,
-      "sha256": "8298726ac6055afc6440222495f84f7d30ad40da9d205b144b00bf1e0b744051",
+      "size": 341418,
+      "sha256": "c7e499841875b6080a0cd47c45406f6835ca797a3e37088fe8967938dcbe90a8",
       "builtin": false
     },
     {
@@ -168,10 +169,10 @@
       "proper": "特斯丁",
       "sound": "Garithos",
       "clips": 19,
-      "duration_ms": 41733,
+      "duration_ms": 41054,
       "pack": "packs/E02K.dgpack",
-      "size": 508679,
-      "sha256": "e1afaa4e222ee4ea599953873de15add174b3a3fe2e08027ee4f8d38fcd1f751",
+      "size": 460822,
+      "sha256": "bc57c4e2c35aae40f29a64bbbe55733031bc6bdc5f397e3b83e4f9f92fa62edb",
       "builtin": false
     },
     {
@@ -180,10 +181,10 @@
       "proper": "奥雷尔．弗拉伊库",
       "sound": "Gyrocopter",
       "clips": 24,
-      "duration_ms": 75430,
+      "duration_ms": 67337,
       "pack": "packs/E02N.dgpack",
-      "size": 887910,
-      "sha256": "232274c5082320ac3a0fdbd1defcedfb6780b398f6007fde1478a4df2a6fad9c",
+      "size": 751577,
+      "sha256": "478b5a847079599f4e5a1da0908c67dae28624b222d41eb97bd1b0ed4eb352d4",
       "builtin": false
     },
     {
@@ -192,10 +193,10 @@
       "proper": "卢比克",
       "sound": "DruidOfTheTalon",
       "clips": 20,
-      "duration_ms": 35941,
+      "duration_ms": 35239,
       "pack": "packs/E02X.dgpack",
-      "size": 448760,
-      "sha256": "11bc85f864f9d87218ccd13037371deb267dd48b3219681f22f5b3f75d1eaff9",
+      "size": 397041,
+      "sha256": "6ff27ec92e5a1503910ff9032ba694600964aaf871ec30d94c310527ba667ae1",
       "builtin": false
     },
     {
@@ -204,10 +205,10 @@
       "proper": "瑞兹拉克,瑞兹拉克,瑞兹拉克,瑞兹拉克,瑞兹拉克,史莱德",
       "sound": "GoblinZeppelin",
       "clips": 15,
-      "duration_ms": 33890,
+      "duration_ms": 33506,
       "pack": "packs/E032.dgpack",
-      "size": 429478,
-      "sha256": "c165894a2546b69d8d8009a8bd9c86a992c32517eaeff82dadfbb7204b4e4975",
+      "size": 378812,
+      "sha256": "afd04ea746b1f53c2c4c09a992bc9c42b6222c38dd81550429b55c2ab68100b3",
       "builtin": false
     },
     {
@@ -216,10 +217,10 @@
       "proper": "|c00FFFF00Gorzerk|r,暗惧者,暗惧者,暗惧者,暗惧者,暗惧者,暗惧者,暗惧者",
       "sound": "Draenei",
       "clips": 22,
-      "duration_ms": 51085,
+      "duration_ms": 50106,
       "pack": "packs/EC45.dgpack",
-      "size": 615916,
-      "sha256": "a2a354b157fc8d58ca0fbd94db06e79b55f6d2235761a0bd44a9ac2167cf1d54",
+      "size": 560899,
+      "sha256": "0c87febb9fd1c41f25f4ff0ebfbdd09ce7f24cb00e7432618ec649b92f3853c0",
       "builtin": false
     },
     {
@@ -228,10 +229,10 @@
       "proper": "里瑟尔．死亡使者",
       "sound": "Hydralisk",
       "clips": 7,
-      "duration_ms": 9415,
+      "duration_ms": 9300,
       "pack": "packs/EC57.dgpack",
-      "size": 156635,
-      "sha256": "5d3a89477153d26660c054cd00eef669748944eda20f4cd932086e2cddf3ced6",
+      "size": 110807,
+      "sha256": "9f78fd6f432b79f3ad0a4ce57c10b9808a2d324292b20fcaee6b273209c0d344",
       "builtin": false
     },
     {
@@ -240,10 +241,10 @@
       "proper": "蝮蛇",
       "sound": "NagaMyrmidon",
       "clips": 21,
-      "duration_ms": 65450,
+      "duration_ms": 64975,
       "pack": "packs/EC77.dgpack",
-      "size": 773151,
-      "sha256": "5266e84a3c4b3b031015babf1b1ceba02826bdef4ec4fe88d02ee992fc0019d3",
+      "size": 725433,
+      "sha256": "300b54b658056a8208ced404fccfff6b0c6fdd0efda5fcbc7e0291f12b721060",
       "builtin": false
     },
     {
@@ -252,10 +253,10 @@
       "proper": "玛吉纳,玛吉纳,玛吉纳,|c00FFFF00BurNIng|r,玛吉纳,玛吉纳,玛吉纳",
       "sound": "HeroDemonHunter",
       "clips": 23,
-      "duration_ms": 67414,
+      "duration_ms": 66169,
       "pack": "packs/Edem.dgpack",
-      "size": 797608,
-      "sha256": "e6880d13dae62e79056ec7320110e72874d8109aa42f75adbf50689c247050bc",
+      "size": 738678,
+      "sha256": "d65a18c674ce9efd63d086295b00bcea4b24dfd96a8febbfb38e36e4d19c6253",
       "builtin": false
     },
     {
@@ -264,10 +265,10 @@
       "proper": "恐怖利刃",
       "sound": "EvilIllidan",
       "clips": 21,
-      "duration_ms": 48622,
+      "duration_ms": 48281,
       "pack": "packs/Eevi.dgpack",
-      "size": 587516,
-      "sha256": "f61aa2c7996c8bfc1897809fe04fae37e638f7b990ef6774e4b3ecaf5392113b",
+      "size": 518642,
+      "sha256": "287338f5ba99d4b9f343920cac2eb2c781cfbbeb1504e098ac47b04fc7180b0f",
       "builtin": false
     },
     {
@@ -276,10 +277,10 @@
       "proper": "恶毒的拉席克",
       "sound": "Cairne",
       "clips": 18,
-      "duration_ms": 33923,
+      "duration_ms": 33146,
       "pack": "packs/Ekee.dgpack",
-      "size": 421836,
-      "sha256": "2b2a9972f3b003cd066a217f1f5044c5b0925a8657b3f5dfd44df462843de548",
+      "size": 374474,
+      "sha256": "3e842c0354579e2a4bcb9b422d4c85ca3b695bedf795c716ef2f94eb2763492f",
       "builtin": false
     },
     {
@@ -288,10 +289,10 @@
       "proper": "弗里奥",
       "sound": "Furion",
       "clips": 18,
-      "duration_ms": 36569,
+      "duration_ms": 34699,
       "pack": "packs/Emns.dgpack",
-      "size": 460228,
-      "sha256": "9c38f45fb7f2fac232f249efbfbfc719ab6254acf3e4528bdbc1572a4c42a61a",
+      "size": 391609,
+      "sha256": "193cc660b10430b90850803cf231bfd3d7f1d0bc24ad3a7dd9f39cf4faaf9a74",
       "builtin": false
     },
     {
@@ -300,10 +301,10 @@
       "proper": "爱由莎,爱由莎,爱由莎,爱由莎,爱由莎,爱由莎,爱由莎,斑比",
       "sound": "Dryad",
       "clips": 22,
-      "duration_ms": 44313,
+      "duration_ms": 43779,
       "pack": "packs/Emoo.dgpack",
-      "size": 536828,
-      "sha256": "60d85ac710a3443c0d1b7f8145720a230b8eeaf98ae343cbe5e02ec47f904a72",
+      "size": 490498,
+      "sha256": "4086c9943bfdefa7f98f330a6b996fce183cb86332ff5cfa0e2cd7e9451226a2",
       "builtin": false
     },
     {
@@ -312,10 +313,10 @@
       "proper": "茉崔蒂",
       "sound": "HeroWarden",
       "clips": 22,
-      "duration_ms": 43473,
+      "duration_ms": 41130,
       "pack": "packs/Ewar.dgpack",
-      "size": 529763,
-      "sha256": "c339147323f5d853b18821f6c9cac162579ce22c8235179f3dd77406d71802ed",
+      "size": 461836,
+      "sha256": "8eb514f2d910d6cef3e4364f51b4bc89c9deb74527a5c8b510c9d208c17dbd5a",
       "builtin": false
     },
     {
@@ -324,10 +325,10 @@
       "proper": "布兰德瓦登",
       "sound": "Centaur",
       "clips": 12,
-      "duration_ms": 17322,
+      "duration_ms": 17081,
       "pack": "packs/H000.dgpack",
-      "size": 243022,
-      "sha256": "861c38255502106200f0d2358fb87e2f6f8b02f0ffcd6ad15e7b865cd2a96a7b",
+      "size": 196905,
+      "sha256": "8d8f490d7c42a865a9ae7d2e836b586294ec28c27127aa07048c4749c374164c",
       "builtin": false
     },
     {
@@ -336,10 +337,10 @@
       "proper": "斯文",
       "sound": "Tichondrius",
       "clips": 17,
-      "duration_ms": 38171,
+      "duration_ms": 36577,
       "pack": "packs/H001.dgpack",
-      "size": 471810,
-      "sha256": "dd10a6859a1ff5008336d1948bbe91c4ad35708d5e8168099436a78e44a11e7b",
+      "size": 411616,
+      "sha256": "792c797652518f0a63f37d3c1cd7efe175301deb08ef0b26308ecfdf1d741bdf",
       "builtin": false
     },
     {
@@ -348,10 +349,10 @@
       "proper": "莉娜．茵巴斯",
       "sound": "Sorceress",
       "clips": 20,
-      "duration_ms": 39247,
+      "duration_ms": 37978,
       "pack": "packs/H004.dgpack",
-      "size": 482406,
-      "sha256": "dac395e69428bb91065bdcee04abd8e0b402269eccfabb1ffb173354d2daf3a5",
+      "size": 427484,
+      "sha256": "46ecb225103673c03522cfaa33a088a6006f1d84b2b9ec866d22e9a451f80d63",
       "builtin": false
     },
     {
@@ -360,10 +361,10 @@
       "proper": "瑞格沃",
       "sound": "RazorMane",
       "clips": 10,
-      "duration_ms": 4780,
+      "duration_ms": 4773,
       "pack": "packs/H008.dgpack",
-      "size": 107944,
-      "sha256": "1116c929fc99a2959daa29a003fc2f8386e103e73d43d0b23c119ec1ba0beb86",
+      "size": 56899,
+      "sha256": "6931589a8c375b7d2140a55aeb2e3801de321852bc50b287afdda4ce4324d9b5",
       "builtin": false
     },
     {
@@ -372,10 +373,10 @@
       "proper": "成龙,陈,陈,陈,陈,陈,陈,车臣",
       "sound": "Thrall",
       "clips": 17,
-      "duration_ms": 31547,
+      "duration_ms": 30206,
       "pack": "packs/H00A.dgpack",
-      "size": 396765,
-      "sha256": "3525ac935e7c93200c51ea3222a9bf056480a093373bcb055bca73e275d7ba79",
+      "size": 341386,
+      "sha256": "bfc13fad008813dad90507f6a31d5a3ee8221416fdf76942ece817806e0c3afb",
       "builtin": false
     },
     {
@@ -384,10 +385,10 @@
       "proper": "雷克萨",
       "sound": "Beastmaster",
       "clips": 21,
-      "duration_ms": 59275,
+      "duration_ms": 58704,
       "pack": "packs/H00D.dgpack",
-      "size": 701991,
-      "sha256": "e6ce5d97dcb6f5d87c051ecd36baa90ffa97e2063e9155146217d597492ab9b8",
+      "size": 655489,
+      "sha256": "3b46ac76acd9dd65a50fb58e108ceb05b73c0f3080b1b902a0d66b2e06e41709",
       "builtin": false
     },
     {
@@ -396,10 +397,10 @@
       "proper": "帕格纳",
       "sound": "Shade",
       "clips": 20,
-      "duration_ms": 46975,
+      "duration_ms": 44174,
       "pack": "packs/H00H.dgpack",
-      "size": 580600,
-      "sha256": "4a1ab92f474455c704c812016012d3fa089657f94484331dfba341272afcb8b4",
+      "size": 497564,
+      "sha256": "50de5a547ac06724571fd2ac6bd83dc17fbc7c433f04f576a19e63a6f55572c2",
       "builtin": false
     },
     {
@@ -408,10 +409,10 @@
       "proper": "米波,米波,米波,米波,米波,米波,米波,|c00FFFF00MeePwn|r,|c00FFFF00MeePwn|r,|c00FFFF00MeePwn|r",
       "sound": "Kobold",
       "clips": 14,
-      "duration_ms": 13760,
+      "duration_ms": 13538,
       "pack": "packs/H00I.dgpack",
-      "size": 205976,
-      "sha256": "ab8a8643c306f969349b2f11ee6b1b95b2a38d5d68f772bbc9cf9d45ec5673c3",
+      "size": 157987,
+      "sha256": "11d5b10a7676e4d4e8fd1eda9b776be14192d98d4188ffc0283e16ec0881e61f",
       "builtin": false
     },
     {
@@ -420,10 +421,10 @@
       "proper": "斯奎，斯布林和斯布伦,斯奎，斯布林和斯布伦,斯奎，斯布林和斯布伦,斯奎，斯布林和斯布伦,斯奎，斯布林和斯布伦,王炸",
       "sound": "GoblinSapper",
       "clips": 23,
-      "duration_ms": 35371,
+      "duration_ms": 34561,
       "pack": "packs/H00K.dgpack",
-      "size": 445704,
-      "sha256": "3a97cb0d02627e4e17a427f896a008472b72342128d9b443f1fc684d682124b1",
+      "size": 390119,
+      "sha256": "c62627409a42448c84f25219202e6807427b470adfd80d8ef0c44a71aa08a267",
       "builtin": false
     },
     {
@@ -432,10 +433,10 @@
       "proper": "依什卡菲尔",
       "sound": "Draenei",
       "clips": 22,
-      "duration_ms": 51085,
+      "duration_ms": 50106,
       "pack": "packs/H00N.dgpack",
-      "size": 613439,
-      "sha256": "ddb812f2fade7452c69bc635be02511f8eb17d04cdcfc601176d3dbafd8e5f7e",
+      "size": 560631,
+      "sha256": "7ca53fdb6f799154264003bba006d35439ef2b05b63f155f8ea4d021fc54d15e",
       "builtin": false
     },
     {
@@ -444,10 +445,10 @@
       "proper": "哈斯卡",
       "sound": "HeadHunter",
       "clips": 18,
-      "duration_ms": 27279,
+      "duration_ms": 26412,
       "pack": "packs/H00Q.dgpack",
-      "size": 354924,
-      "sha256": "6da52ac13ea2b2a1f29881f0321039b96d5f60a707f7466843d6cc882aac56fd",
+      "size": 285459,
+      "sha256": "a29fdbb553f0ebe00dd8fa2beeb3b57169e3b2674ec5a33b222b23c84fee714d",
       "builtin": false
     },
     {
@@ -456,10 +457,10 @@
       "proper": "挽歌",
       "sound": "Zombie",
       "clips": 3,
-      "duration_ms": 4957,
+      "duration_ms": 4882,
       "pack": "packs/H00R.dgpack",
-      "size": 105272,
-      "sha256": "60d3e420b6435196a1bc45a9879f30906dd2cbb9abe9836a2221641709677ff8",
+      "size": 43507,
+      "sha256": "10cb6f7ad9b1446c3fcc630fded78c5db18bad61c13386ec725be4ee54bdb2ac",
       "builtin": false
     },
     {
@@ -468,10 +469,10 @@
       "proper": "雷神．风暴烈酒",
       "sound": "DruidOfTheTalon",
       "clips": 20,
-      "duration_ms": 35941,
+      "duration_ms": 35239,
       "pack": "packs/H00S.dgpack",
-      "size": 442111,
-      "sha256": "d3af3b0f459a34d4c7f7b8e9f1c1e78da59f705b0262f53d143c8235bdcdb564",
+      "size": 395981,
+      "sha256": "a03ffcfecc891b9ec5111a1c7dc44a573545e06ff455d6c1aca56d048e77933b",
       "builtin": false
     },
     {
@@ -480,10 +481,10 @@
       "proper": "瑞托崔普",
       "sound": "GoblinZeppelin",
       "clips": 15,
-      "duration_ms": 33890,
+      "duration_ms": 33506,
       "pack": "packs/H00T.dgpack",
-      "size": 426142,
-      "sha256": "8aec60c3cf29013ce1d5575bb8af803a06298d59a5656d057a32e654e5a43749",
+      "size": 377765,
+      "sha256": "7f22a3ef667e2818239fe5d0934d435d421c59f8ad48e93a85d25386df14a06f",
       "builtin": false
     },
     {
@@ -492,10 +493,10 @@
       "proper": "凯尔,凯尔,凯尔,凯尔,凯尔,凯尔,凯尔,卡尔,卡尔-艾尔,卡尔",
       "sound": "BloodElfSorceror",
       "clips": 21,
-      "duration_ms": 61318,
+      "duration_ms": 60428,
       "pack": "packs/H00U.dgpack",
-      "size": 725704,
-      "sha256": "7c74d32f73fbe3b4abf46199ce1573e65fb8ef599c55eb5d7d86101e1a5e1329",
+      "size": 674714,
+      "sha256": "be0471c2249bbe62d07d7cda08022ab57cb29ce052f92cfe8f1ceea6eba7bfc6",
       "builtin": false
     },
     {
@@ -504,10 +505,10 @@
       "proper": "美杜莎",
       "sound": "SeaWitch",
       "clips": 21,
-      "duration_ms": 48182,
+      "duration_ms": 47826,
       "pack": "packs/H00V.dgpack",
-      "size": 587287,
-      "sha256": "51998ebb65f79d396137ef32271d07233fe15d4c6d1b805effe97f49a5f6e15c",
+      "size": 536789,
+      "sha256": "851b955101b07fb29be748d3e774786815baecf6ead7c4f6db83289b1deaf266",
       "builtin": false
     },
     {
@@ -516,10 +517,10 @@
       "proper": "戴林．普罗德摩尔,戴林．普罗德摩尔,昆卡,椰子,戴林．普罗德摩尔,昭然船长,昆卡,昆卡,戴林．普罗德摩尔",
       "sound": "Proudmoore",
       "clips": 15,
-      "duration_ms": 29415,
+      "duration_ms": 28996,
       "pack": "packs/H06S.dgpack",
-      "size": 371829,
-      "sha256": "dc067a2d9d05774a7dd68f99cdcbe3fb539831240da2f6dd51a0a395f275b9c8",
+      "size": 327396,
+      "sha256": "97dfc75f2fce8034cd3b4c5b5de7e886a254b7153d004897769fb07e28962f65",
       "builtin": false
     },
     {
@@ -528,10 +529,10 @@
       "proper": "斯拉克",
       "sound": "Murloc",
       "clips": 13,
-      "duration_ms": 8328,
+      "duration_ms": 7922,
       "pack": "packs/H071.dgpack",
-      "size": 151529,
-      "sha256": "bade55d6b3716f5ed2d5ee1b6913c02414f7a82af7b0ec2614055c50553d2e73",
+      "size": 96970,
+      "sha256": "3322623b76ccc3b9d5edf6c303e711c18d1a58de3f63bf9c8c3f028cc7dafd5c",
       "builtin": false
     },
     {
@@ -540,10 +541,10 @@
       "proper": "扎贡纳斯",
       "sound": "DragonHawk",
       "clips": 16,
-      "duration_ms": 46539,
+      "duration_ms": 41564,
       "pack": "packs/H0DO.dgpack",
-      "size": 569815,
-      "sha256": "529afd2c0670c51efa08eec3db6c8bdfe4b6233c2a1ad6ceed6569e8aab4f9ef",
+      "size": 467910,
+      "sha256": "10c3d5bb48b334411db13584e00369bd0765bb101a341030730b549a9fefb75e",
       "builtin": false
     },
     {
@@ -552,10 +553,10 @@
       "proper": "司里希丝",
       "sound": "NagaSiren",
       "clips": 20,
-      "duration_ms": 37895,
+      "duration_ms": 37698,
       "pack": "packs/HC49.dgpack",
-      "size": 469807,
-      "sha256": "88c2e44ee2e57af3521265c6681a819152c1f19907eedf61d56981e99f150924",
+      "size": 424398,
+      "sha256": "4fe11b84842fbc5ec6eb5c3e67d893c6de2e965bf89d3d3473a647adcb83d41d",
       "builtin": false
     },
     {
@@ -564,10 +565,10 @@
       "proper": "力丸,力丸,力丸,力丸,力丸,力丸,力丸,力丸,力丸,瑞奇．马丁",
       "sound": "Satyr",
       "clips": 17,
-      "duration_ms": 21475,
+      "duration_ms": 20735,
       "pack": "packs/HC92.dgpack",
-      "size": 300468,
-      "sha256": "215fd4fe0fcc69023c91400ad072c5a8c6d8300e8538f804b7c448b67553914e",
+      "size": 238921,
+      "sha256": "2dc3c66adeee968c4ef8eb641cd8de19c5b7c591977c5121b65a89e1ad5916da",
       "builtin": false
     },
     {
@@ -576,10 +577,10 @@
       "proper": "鲁夫特伦",
       "sound": "AncientProtector",
       "clips": 3,
-      "duration_ms": 6485,
+      "duration_ms": 6312,
       "pack": "packs/Hamg.dgpack",
-      "size": 127846,
-      "sha256": "a404a7911639f314e5d1374815380edb8add401931472179689cdedffaeac480",
+      "size": 79001,
+      "sha256": "738bc2e9c48b4d214b7ec05115f4cff8542f27cba7ae25aa106c1f3b96880d55",
       "builtin": false
     },
     {
@@ -588,10 +589,10 @@
       "proper": "普里斯特．雷霆之怒",
       "sound": "Arthas",
       "clips": 23,
-      "duration_ms": 30258,
+      "duration_ms": 28448,
       "pack": "packs/Harf.dgpack",
-      "size": 386474,
-      "sha256": "8fccecc6f3b36d4142a827a3ebe28b4f8ba9249471087c7f967303cad078a57b",
+      "size": 322454,
+      "sha256": "ba70469cf1b67b41e0f555945205447200e18ab78df6eb242db9ac12cc656292",
       "builtin": false
     },
     {
@@ -600,10 +601,10 @@
       "proper": "伊扎洛,伊扎洛,伊扎洛,伊扎洛,伊扎洛,伊扎洛,甘道夫,伊扎洛",
       "sound": "HeroArchMage",
       "clips": 17,
-      "duration_ms": 37481,
+      "duration_ms": 35041,
       "pack": "packs/Hblm.dgpack",
-      "size": 463139,
-      "sha256": "ed7e708bf93026e212b927deb518a95c0133f5415e73e7c0dc60abb15b130fdc",
+      "size": 394614,
+      "sha256": "88b6953fdcc1cb4933c36d3363e2002b655994f9d9c274665195d877df91f141",
       "builtin": false
     },
     {
@@ -612,10 +613,10 @@
       "proper": "莉莱．克丽丝芙",
       "sound": "Jaina",
       "clips": 16,
-      "duration_ms": 19003,
+      "duration_ms": 18806,
       "pack": "packs/Hjai.dgpack",
-      "size": 263265,
-      "sha256": "a6dbde3e18e07b05e496c53fbfbbc11d9f3a5f04dd788b15e19b4a8af3668fef",
+      "size": 216219,
+      "sha256": "9903b44d225c5b6d0157508979a4f52098496d99d481ed7afab89b4d196d237d",
       "builtin": true
     },
     {
@@ -624,10 +625,10 @@
       "proper": "达维安爵士,达维安爵士,达维安爵士,达维安爵士,达维安爵士,戳戳龙,达维安爵士",
       "sound": "Captain",
       "clips": 11,
-      "duration_ms": 15970,
+      "duration_ms": 15230,
       "pack": "packs/Hlgr.dgpack",
-      "size": 230747,
-      "sha256": "4d2199089dcccb15099493ca78e32d15f5f559131542f42ade9152d8220d575d",
+      "size": 176938,
+      "sha256": "13d184b873e7f32f9e7f18cd8ade074774e4510e8cd37287c67d335e1ed7c846",
       "builtin": false
     },
     {
@@ -636,10 +637,10 @@
       "proper": "|c00FFFF00Merlini|r,宙斯,宙斯,宙斯,宙斯,宙斯,宙斯,宙斯",
       "sound": "Muradin",
       "clips": 20,
-      "duration_ms": 50963,
+      "duration_ms": 50233,
       "pack": "packs/Hmbr.dgpack",
-      "size": 622759,
-      "sha256": "7b4fd835afcd2f2ddfdf889693b7736c9f2658766a5974ba607ea15859fe13fb",
+      "size": 563710,
+      "sha256": "f3b04ba6a43c65db8c06064b84235629c22c1df9a1a39ee5f4f805fc4d0fc720",
       "builtin": false
     },
     {
@@ -648,10 +649,10 @@
       "proper": "阿格隆．碎石者",
       "sound": "Ogre",
       "clips": 18,
-      "duration_ms": 27306,
+      "duration_ms": 26844,
       "pack": "packs/Hmkg.dgpack",
-      "size": 352066,
-      "sha256": "6ac62b1786291e32f0736a8f8992e684acd30fd03f8e20c079bf633658b57ce3",
+      "size": 304454,
+      "sha256": "55032325e85fb2da3edb69cf429131a471ac723546d0f66292d8dba984d26741",
       "builtin": false
     },
     {
@@ -660,10 +661,10 @@
       "proper": "乌尔萨,乌尔萨,乌尔萨,毛毛熊,乌尔萨,乌尔萨,乌尔萨,毛毛熊,乌尔萨,乌尔萨,乌尔萨,乌尔萨,乌尔萨",
       "sound": "Furbolg",
       "clips": 13,
-      "duration_ms": 18790,
+      "duration_ms": 18082,
       "pack": "packs/Huth.dgpack",
-      "size": 253885,
-      "sha256": "454ba0ddd20e0d0e66f3898dba578508e74fe01d9f46b932c7c4e17ee224eab1",
+      "size": 188300,
+      "sha256": "665d576725c2e3cf04634dd6115bbff33698f73800c235a13565f08e48360368",
       "builtin": false
     },
     {
@@ -672,10 +673,10 @@
       "proper": "史德利古尔",
       "sound": "HeroFireLord",
       "clips": 19,
-      "duration_ms": 59985,
+      "duration_ms": 59382,
       "pack": "packs/Hvsh.dgpack",
-      "size": 717196,
-      "sha256": "be5b10667f60053eadd5c84d28126428b624e243e2964f32108fba84214af274",
+      "size": 663677,
+      "sha256": "7570119f4f97b159ffdae11b3d3b61f5475849445b980335a624ae22ef96ec06",
       "builtin": false
     },
     {
@@ -684,10 +685,10 @@
       "proper": "仙德尔莎．丝木,|c00FFFF00820|r,仙德尔莎．丝木,仙德尔莎．丝木",
       "sound": "EvilSylvanas",
       "clips": 19,
-      "duration_ms": 34101,
+      "duration_ms": 33873,
       "pack": "packs/Hvwd.dgpack",
-      "size": 426774,
-      "sha256": "7972278e249dad5c9a5632383c25a22df05ad4165907f6f5a47f39d4f98155ff",
+      "size": 382257,
+      "sha256": "589f603325466b706d089649a8598b08efd65796f0fc888b6b4f5dec4634a7dd",
       "builtin": false
     },
     {
@@ -696,10 +697,10 @@
       "proper": "帕克,帕克,帕克,帕克,帕克,帕克,帕克,库普-库普",
       "sound": "FaerieDragon",
       "clips": 8,
-      "duration_ms": 12819,
+      "duration_ms": 9801,
       "pack": "packs/N00B.dgpack",
-      "size": 195055,
-      "sha256": "7eaa240575c2bef2ca0f58192acb06e6507c10e5d714c07aefe6e1e82ad83745",
+      "size": 95670,
+      "sha256": "ffae836c0bccf46784b1fa29fbbf1265c412e0e5ab89d4af4bc56120974d88fd",
       "builtin": false
     },
     {
@@ -708,10 +709,10 @@
       "proper": "阿兹加洛",
       "sound": "HeroPitLord",
       "clips": 20,
-      "duration_ms": 94049,
+      "duration_ms": 93216,
       "pack": "packs/N00R.dgpack",
-      "size": 1093293,
-      "sha256": "5f26edc930830da9ebe44ebb50be48b7ee57845149013889b97ecdd41ca42428",
+      "size": 1037242,
+      "sha256": "f849423590fd32a9327289f1486399406a99e551b7d3dcf6f16b5a4acea72bcd",
       "builtin": false
     },
     {
@@ -720,10 +721,10 @@
       "proper": "杰拉考",
       "sound": "IceTroll",
       "clips": 18,
-      "duration_ms": 23023,
+      "duration_ms": 22138,
       "pack": "packs/N016.dgpack",
-      "size": 307201,
-      "sha256": "7951c4f243f3c1d459be04e4cc79edfc399af6caaf7160120e3c812f2c9223ed",
+      "size": 253068,
+      "sha256": "ba76be19617243ff84f68f97fa8f63af99598dfda67990482110370e71e3632d",
       "builtin": false
     },
     {
@@ -732,10 +733,10 @@
       "proper": "诺崇",
       "sound": "SpellBreaker",
       "clips": 19,
-      "duration_ms": 49545,
+      "duration_ms": 48822,
       "pack": "packs/N01A.dgpack",
-      "size": 596853,
-      "sha256": "14c8546d1470183612aa5d67b0d6cead7f6771d1cfb7bcf3e506500cdad6b2db",
+      "size": 546859,
+      "sha256": "89213dbd00757917ab69d25add4ff2a450673522375bf376d25d534ea943d278",
       "builtin": false
     },
     {
@@ -744,10 +745,10 @@
       "proper": "拉泽尔．黑酿",
       "sound": "HeroGoblinAlchemist",
       "clips": 19,
-      "duration_ms": 44847,
+      "duration_ms": 44044,
       "pack": "packs/N01I.dgpack",
-      "size": 549816,
-      "sha256": "9ee985ade0962ba9cadc41d697edcb1d72001ed33e8879846393761ed67d1d61",
+      "size": 495042,
+      "sha256": "dfb2c9573d5c901922bd8376d531270c6f097c8dd6b72921d90ea2fed4a95eb9",
       "builtin": false
     },
     {
@@ -756,10 +757,10 @@
       "proper": "悉拉贝尔,悉拉贝尔,悉拉贝尔,悉拉贝尔,悉拉贝尔,悉拉贝尔,悉拉贝尔,悉拉贝尔",
       "sound": "DruidOfTheClaw",
       "clips": 20,
-      "duration_ms": 39883,
+      "duration_ms": 38749,
       "pack": "packs/N01O.dgpack",
-      "size": 493961,
-      "sha256": "814908b6076affcadf81d49cf6a786d1126f6ce1e77ae05313de62801fd20bf9",
+      "size": 435769,
+      "sha256": "8e5dd63cba04bbcbe3dd53c35f2d09b3a8bd6cb495153b7f126360be82ffb007",
       "builtin": false
     },
     {
@@ -768,10 +769,10 @@
       "proper": "米拉娜．夜影,米拉娜．夜影,米拉娜．夜影,米拉娜．夜影,米拉娜．夜影,米拉娜．夜影,米拉娜．夜影,米拉娜．夜影,米拉娜．夜影,米拉娜．夜影,米拉娜．夜影,朱蒙",
       "sound": "HeroMoonPriestess",
       "clips": 19,
-      "duration_ms": 50609,
+      "duration_ms": 48106,
       "pack": "packs/N01V.dgpack",
-      "size": 619798,
-      "sha256": "dc13ae283311384b5012c0d8a20e9fe66ef0dcb4e62b4da201ad04134b78d5ed",
+      "size": 540247,
+      "sha256": "ef3295c93334f810f61be8530bd170401b2b253d43f15eaedbe6aaf085ac76b5",
       "builtin": false
     },
     {
@@ -780,10 +781,10 @@
       "proper": "戴泽",
       "sound": "IceTroll",
       "clips": 18,
-      "duration_ms": 23023,
+      "duration_ms": 22138,
       "pack": "packs/N01W.dgpack",
-      "size": 304395,
-      "sha256": "26e0994b6ce8096ac8d103d4dd68c79e52046c6ea7d0c3b01068e29cb4714eab",
+      "size": 252307,
+      "sha256": "1b7803f1429c39a60e888af2acf0c1f0b27cc855cd12f5f7423f76b6971e01ea",
       "builtin": false
     },
     {
@@ -792,10 +793,10 @@
       "proper": "奥蕾莉亚",
       "sound": "Archer",
       "clips": 22,
-      "duration_ms": 35151,
+      "duration_ms": 34742,
       "pack": "packs/N0EG.dgpack",
-      "size": 433707,
-      "sha256": "58eaec4c1c797e5af8885ed170c0d48ad59b8ceaaf209facb1249e2dc7cbd1d5",
+      "size": 391336,
+      "sha256": "4fc0d98859722ae78302a831c255f1c6883e19002ab93b30e1e8c4e41724ac89",
       "builtin": false
     },
     {
@@ -804,10 +805,10 @@
       "proper": "卡尔德",
       "sound": "SpiritOfVengeance",
       "clips": 12,
-      "duration_ms": 27498,
+      "duration_ms": 26795,
       "pack": "packs/N0HP.dgpack",
-      "size": 354833,
-      "sha256": "79e502ff5893bc2bc40aeccbff7fdca9da98b3883b863f93fe0bac88449de962",
+      "size": 183726,
+      "sha256": "451edebea8e09476d102217f60466e72e7f2ea1b48da8612a43e8980d43e1f44",
       "builtin": false
     },
     {
@@ -816,10 +817,10 @@
       "proper": "新",
       "sound": "PandarenBrewmaster",
       "clips": 22,
-      "duration_ms": 45178,
+      "duration_ms": 43850,
       "pack": "packs/N0M0.dgpack",
-      "size": 548943,
-      "sha256": "3bdee04830f85bba572e957e59718ecf08864132ac1ecf582d762769295b6771",
+      "size": 491799,
+      "sha256": "af1f1eb9906549f518cac97e8fbbcbb24559152a2cce826d0d0056442c2cafb7",
       "builtin": false
     },
     {
@@ -828,10 +829,10 @@
       "proper": "奈里夫",
       "sound": "Priest",
       "clips": 19,
-      "duration_ms": 41729,
+      "duration_ms": 41053,
       "pack": "packs/N0MD.dgpack",
-      "size": 514915,
-      "sha256": "327d4438dc160652b02d4277a0200a7c2704705e6a5cfa20497e5fb329635589",
+      "size": 461609,
+      "sha256": "082aed3b3a4cc25336d136f867b70feb8d80adb66339ea6048dba7bbc07404d3",
       "builtin": false
     },
     {
@@ -840,10 +841,10 @@
       "proper": "考林",
       "sound": "PandarenBrewmaster",
       "clips": 22,
-      "duration_ms": 45178,
+      "duration_ms": 43850,
       "pack": "packs/N0MU.dgpack",
-      "size": 547258,
-      "sha256": "bb93e036c8d4c95f1beca8dad34e66f2128dca9fa236b84911e01fbf0a97a2a8",
+      "size": 491394,
+      "sha256": "49ed5c9111558f3481efccda82be7254157052ade6c32f8f996be26e4aefe02b",
       "builtin": false
     },
     {
@@ -852,10 +853,10 @@
       "proper": "李奥瑞克王",
       "sound": "HeroDemonHunterMorphed",
       "clips": 23,
-      "duration_ms": 68646,
+      "duration_ms": 66627,
       "pack": "packs/NC00.dgpack",
-      "size": 810103,
-      "sha256": "ef4156dbda36c81fbeefe125616912b11f3d83580424b2f15f966607f99682b5",
+      "size": 743570,
+      "sha256": "80234cb18f26ca425ff32b78f3ab79af0cc01ffaa35b0b93a2d5ca24be692877",
       "builtin": false
     },
     {
@@ -864,10 +865,10 @@
       "proper": "刚铎",
       "sound": "Akama",
       "clips": 24,
-      "duration_ms": 51470,
+      "duration_ms": 50796,
       "pack": "packs/Naka.dgpack",
-      "size": 624350,
-      "sha256": "d6be6a0089e5d6899fe0f2110ed68a8efe5a3881e18655006561641659f78198",
+      "size": 569310,
+      "sha256": "c2de9e4ba7227b2463b7609d295a7c6b7a58cc9b578ae5e03355d5106d6231bf",
       "builtin": false
     },
     {
@@ -876,10 +877,10 @@
       "proper": "尤涅若",
       "sound": "HeroBladeMaster",
       "clips": 17,
-      "duration_ms": 23954,
+      "duration_ms": 23651,
       "pack": "packs/Nbbc.dgpack",
-      "size": 319915,
-      "sha256": "a546957e0b27bbf517e12475af6f129510565ed19319262dd4901fcdacb10f8f",
+      "size": 270401,
+      "sha256": "4cd2bfa386b46cc5ac4296ba1001677b096280eca351b74d5ce3917f1364a992",
       "builtin": true
     },
     {
@@ -888,10 +889,10 @@
       "proper": "崔希丝",
       "sound": "DarkRanger",
       "clips": 18,
-      "duration_ms": 55631,
+      "duration_ms": 52466,
       "pack": "packs/Nbrn.dgpack",
-      "size": 668434,
-      "sha256": "5eed5f645b71adca2395ea72f3b1da4127c6e3417e6db4577866d8807ebae524",
+      "size": 587361,
+      "sha256": "e16058646b79d1968824fd2429bb28a19b9bc421f27f68e7e5311748c82226b4",
       "builtin": false
     },
     {
@@ -900,10 +901,10 @@
       "proper": "奈文魔尔,奈文魔尔,奈文魔尔,奈文魔尔,奈文魔尔,奈文魔尔,奈文魔尔,奈文魔尔,奈文魔尔,奈文魔尔,|c00FFFF00YaphetS|r",
       "sound": "HeroDreadLord",
       "clips": 20,
-      "duration_ms": 50311,
+      "duration_ms": 49964,
       "pack": "packs/Nfir.dgpack",
-      "size": 600530,
-      "sha256": "d51bb7ca7c258292aed0306b0e301aec621a4383da9b972c33bb06fb42cc82cc",
+      "size": 558683,
+      "sha256": "1074edd636107e6e611cab99cf27a923a59d48622ae9a6ea7af58b311c49ed33",
       "builtin": true
     },
     {
@@ -912,10 +913,10 @@
       "proper": "曼吉克斯",
       "sound": "PandarenBrewmaster",
       "clips": 22,
-      "duration_ms": 45178,
+      "duration_ms": 43850,
       "pack": "packs/Npbm.dgpack",
-      "size": 548989,
-      "sha256": "05262460bf8e82546f9c2b70c99c457d6656c15ce437857e95fe08d86df218e2",
+      "size": 491470,
+      "sha256": "3a6d8947e7f96e4ab37b248b0c0b05c094c1338857a77668e448d3cd45416971",
       "builtin": false
     },
     {
@@ -924,10 +925,10 @@
       "proper": "鲍什,鲍什,鲍什,鲍什,鲍什,|c00FFFF00X!!|r,鲍什",
       "sound": "HeroTinker",
       "clips": 22,
-      "duration_ms": 54164,
+      "duration_ms": 53515,
       "pack": "packs/Ntin.dgpack",
-      "size": 649610,
-      "sha256": "4f3b0032c8e66e301c0b22b2e3d13ca617c170d04f7b19e6becde6934c10816e",
+      "size": 598846,
+      "sha256": "763144b7e53084fe4c325c444abf976d3645efff09efa55c824e04c490bbb4d1",
       "builtin": false
     },
     {
@@ -936,10 +937,10 @@
       "proper": "巴拉森,巴拉森,巴拉森,巴拉森,巴拉森,小鸟哔哔,巴拉森,巴拉森",
       "sound": "SpiritWalker",
       "clips": 21,
-      "duration_ms": 59341,
+      "duration_ms": 57626,
       "pack": "packs/O00J.dgpack",
-      "size": 712600,
-      "sha256": "401b3a977fe0b3b7091fcdc6135d9db750aaa44dac1c61d1f5b499da3e1abeb6",
+      "size": 644676,
+      "sha256": "b8f5d0e39558f3f9fc8c8b8bc1dff3a93edd54a3fbd0e9baa438ef31587964d3",
       "builtin": false
     },
     {
@@ -948,10 +949,10 @@
       "proper": "变体精灵",
       "sound": "WaterElemental",
       "clips": 14,
-      "duration_ms": 20806,
+      "duration_ms": 18917,
       "pack": "packs/O00P.dgpack",
-      "size": 280653,
-      "sha256": "8a5bae01184189692dbfa3fde6308e713083de5acc28f1d5267bc55b16dd2478",
+      "size": 217410,
+      "sha256": "45644e5eb14e975fa305b19e058c31c77064dc5d67b1ca485afb6826671631fe",
       "builtin": false
     },
     {
@@ -960,10 +961,10 @@
       "proper": "陶．雷霆号角,卡兹．石诏,凯恩．血蹄,凯恩．血蹄,凯恩．血蹄,凯恩．血蹄,凯恩．血蹄,凯恩．血蹄,凯恩．血蹄,凯恩．血蹄,凯恩．血蹄,凯恩．血蹄",
       "sound": "HeroTaurenChieftain",
       "clips": 19,
-      "duration_ms": 43081,
+      "duration_ms": 41887,
       "pack": "packs/O015.dgpack",
-      "size": 533946,
-      "sha256": "3d35c358425839c22afd86682fb93cc764527e80120a09e1b130c65b8f90a0b7",
+      "size": 471591,
+      "sha256": "4ea4d22cdf4c777cd00cb86d44f0b22ecfeb8e5dfe4abcaa7a053f9edbf1d3e0",
       "builtin": false
     },
     {
@@ -972,10 +973,10 @@
       "proper": "金扎卡,金扎卡,金扎卡,金扎卡,金扎卡,金扎卡,金扎卡,金扎卡,金扎卡",
       "sound": "TrollBatrider",
       "clips": 21,
-      "duration_ms": 56751,
+      "duration_ms": 53843,
       "pack": "packs/O016.dgpack",
-      "size": 673514,
-      "sha256": "4c9c60787179b52ad62d8e31bab6c13b4abbd0ed2e3406d9bc4cba0ab3ab62a2",
+      "size": 601451,
+      "sha256": "757f101df71cfdb241ac8fb935cd3fb1299e728edb28282bb092027b53edb7c0",
       "builtin": false
     },
     {
@@ -984,10 +985,10 @@
       "proper": "伊俄,伊俄,伊俄,伊俄,伊俄,伊俄,伊俄,伊俄,伊俄,伊俄,伊俄,伊俄,圣太摩,怪球",
       "sound": "Wisp",
       "clips": 10,
-      "duration_ms": 25001,
+      "duration_ms": 11268,
       "pack": "packs/O01F.dgpack",
-      "size": 311949,
-      "sha256": "b3aa3224e6aab6e027bfdd830b00fc393561906dada768c8730f5271c713ef5f",
+      "size": 130449,
+      "sha256": "09e7444d02230370f24c1ed3e45212f40ddcacaa02ca6aff14203d21fb4f9c84",
       "builtin": false
     },
     {
@@ -996,10 +997,10 @@
       "proper": "利维坦",
       "sound": "SeaGiant",
       "clips": 12,
-      "duration_ms": 17263,
+      "duration_ms": 16948,
       "pack": "packs/Ofar.dgpack",
-      "size": 241242,
-      "sha256": "170b5cf7f2b16e55e1a3849762e3dc3bcfce5b1ed463d58a9c960d056aa855b9",
+      "size": 107999,
+      "sha256": "4467f6cfa185aa5eb800f71e80cf3ec6b1ce76454592666da234b67be0dc3be8",
       "builtin": false
     },
     {
@@ -1008,10 +1009,10 @@
       "proper": "阿兹瑞斯",
       "sound": "Grom",
       "clips": 14,
-      "duration_ms": 24965,
+      "duration_ms": 23794,
       "pack": "packs/Ogrh.dgpack",
-      "size": 328041,
-      "sha256": "378fe4754d4de900c7d6005d3465c3b079c8804f7d8691356f3f9d65a9480d5d",
+      "size": 271008,
+      "sha256": "4903d8ce70697c2d9cfe02c348e66c39feb8f89057ddad88d5c5844d2ee5f64a",
       "builtin": false
     },
     {
@@ -1020,10 +1021,10 @@
       "proper": "蒙哥．卡恩,蒙哥．卡恩,蒙哥．卡恩,蒙哥．卡恩,蒙哥．卡恩,蒙哥．卡恩,蒙哥．别摸我",
       "sound": "HeroPitLord",
       "clips": 20,
-      "duration_ms": 94049,
+      "duration_ms": 93216,
       "pack": "packs/Opgh.dgpack",
-      "size": 1080779,
-      "sha256": "230a3021cf7e07426649884e41f9ab46ef2ba329cd8a907204bce18adec3576d",
+      "size": 1035163,
+      "sha256": "3ba7cf8288fd8bcfc329aa3b24631e35136925711f60bcefc5a8aa7005607824",
       "builtin": true
     },
     {
@@ -1032,10 +1033,10 @@
       "proper": "罗斯塔",
       "sound": "Rokhan",
       "clips": 19,
-      "duration_ms": 46695,
+      "duration_ms": 46118,
       "pack": "packs/Orkn.dgpack",
-      "size": 576383,
-      "sha256": "4beb1c7f5385ab968b6b9d2a141aa93dc072bab75fdb486a66f32942c4c18c99",
+      "size": 518523,
+      "sha256": "264bcc1aef6ed7cbaaaa58154f8696be90ba629e72ff0152386b9bfd73c31696",
       "builtin": false
     },
     {
@@ -1044,10 +1045,10 @@
       "proper": "阿特洛波斯",
       "sound": "ObsidianDestroyer",
       "clips": 10,
-      "duration_ms": 27202,
+      "duration_ms": 25798,
       "pack": "packs/Oshd.dgpack",
-      "size": 354857,
-      "sha256": "e875d212e5a0e68cc70b0dbab1bc7703fd9f8b9351c104b5f825d207a81b9dc4",
+      "size": 267179,
+      "sha256": "963535b17b78758d569ded7ab6b17d9e6a602e53b3eec5a9f2488ab0482e18d5",
       "builtin": false
     },
     {
@@ -1056,10 +1057,10 @@
       "proper": "瑞格．石蹄",
       "sound": "Tauren",
       "clips": 18,
-      "duration_ms": 31245,
+      "duration_ms": 30895,
       "pack": "packs/Otch.dgpack",
-      "size": 394889,
-      "sha256": "2ac072fe5c98f0f75ec88cc23849e5d4b7a18c89cd587c40573c9edf72b1c8c4",
+      "size": 348785,
+      "sha256": "5f079c4e880796ebcb5487b20d14346673da3426100e3f9225451a7d25fe5118",
       "builtin": false
     },
     {
@@ -1068,10 +1069,10 @@
       "proper": "阿努巴拉克,阿努巴拉克,阿努巴拉克,阿努巴拉克,阿菜巴拉克,阿努巴拉克,阿努巴拉克,阿努巴拉克",
       "sound": "HeroCryptLord",
       "clips": 21,
-      "duration_ms": 49739,
+      "duration_ms": 46937,
       "pack": "packs/U000.dgpack",
-      "size": 601923,
-      "sha256": "4e8b2b0f66ea39970bb906abe295deeb651471b648f5a299573ba1433e123f19",
+      "size": 526181,
+      "sha256": "d8779dec36613cbcb4206934808c451709448f314965a551f5b5ec3e6eb2dbf3",
       "builtin": false
     },
     {
@@ -1080,10 +1081,10 @@
       "proper": "布蕾克．艾拉齐娜",
       "sound": "Spider",
       "clips": 7,
-      "duration_ms": 6546,
+      "duration_ms": 6378,
       "pack": "packs/U006.dgpack",
-      "size": 116466,
-      "sha256": "89f7f6fd1fa0aabc889e285408c135965e5182725abd29cce6438ee5ad325350",
+      "size": 70718,
+      "sha256": "f30beed0b62ef7647eb84a6292a6190c17147a196f15929b336fb3969eb2b9bf",
       "builtin": false
     },
     {
@@ -1092,10 +1093,10 @@
       "proper": "贝恩霍勒",
       "sound": "Tichondrius",
       "clips": 17,
-      "duration_ms": 38171,
+      "duration_ms": 36577,
       "pack": "packs/U008.dgpack",
-      "size": 472887,
-      "sha256": "0148e35250cfcf4d4574707cb3b26bd5e9e7bf5522106cec0b5c256b373be040",
+      "size": 412035,
+      "sha256": "1f1d4dac913b8898313468692466c3b26fa4553f88d166d8603f4dcebed923e7",
       "builtin": false
     },
     {
@@ -1104,10 +1105,10 @@
       "proper": "涅沙",
       "sound": "ChaosWarlord",
       "clips": 16,
-      "duration_ms": 40849,
+      "duration_ms": 38705,
       "pack": "packs/U00A.dgpack",
-      "size": 500182,
-      "sha256": "a40a0df3c8b2fa181bd8175ebd23bbff5705c43bfcbb93a2e431249666b04a9a",
+      "size": 435224,
+      "sha256": "3ffc7635195ce4d6ea52b65849da0a3bd6ccc1da3ac3f1a5e7c88be67e659d50",
       "builtin": false
     },
     {
@@ -1116,10 +1117,10 @@
       "proper": "奈克斯,奈克斯,奈克斯,奈克斯,咕噜,奈克斯,奈克斯,奈克斯",
       "sound": "Ghoul",
       "clips": 18,
-      "duration_ms": 26135,
+      "duration_ms": 25562,
       "pack": "packs/U00C.dgpack",
-      "size": 345471,
-      "sha256": "14f5045eeec1e6fbccecb68f96cfc9ad0d432dae6058b3dde7f25f2dfcde9ac1",
+      "size": 291043,
+      "sha256": "a57e717840c1eca8f3028f61267dabd3a2076f47fc7c1cb7a088444083f3f27f",
       "builtin": false
     },
     {
@@ -1128,10 +1129,10 @@
       "proper": "罗坦德吉利,罗坦德吉利,罗坦德吉利,罗坦德吉利,罗坦德吉利,罗坦德吉利,罗坦德吉利,罗坦德吉利,罗坦德吉利,老头子",
       "sound": "Acolyte",
       "clips": 22,
-      "duration_ms": 50309,
+      "duration_ms": 48738,
       "pack": "packs/U00E.dgpack",
-      "size": 597574,
-      "sha256": "7298e1a49efdce8d01919d5ec47e393a9bffb1864af1c9ae2594ddb07063d460",
+      "size": 545357,
+      "sha256": "695f07bdf457eb3866cdc6c5192d50cbff3372cf15ae07ce1cd21270528a6d47",
       "builtin": false
     },
     {
@@ -1140,10 +1141,10 @@
       "proper": "胖子",
       "sound": "Abomination",
       "clips": 21,
-      "duration_ms": 33352,
+      "duration_ms": 32931,
       "pack": "packs/U00F.dgpack",
-      "size": 426028,
-      "sha256": "13f3d15911a7232286c1bf27623309dc92cbdc9509ea3f4bfdf71ba020cf3190",
+      "size": 372582,
+      "sha256": "11936c42395a41ef9009fa1149a27d242cdd86a4437174a5c9d1b28760836887",
       "builtin": false
     },
     {
@@ -1152,10 +1153,10 @@
       "proper": "克里瑟历斯",
       "sound": "CryptFiend",
       "clips": 20,
-      "duration_ms": 51032,
+      "duration_ms": 48265,
       "pack": "packs/U00K.dgpack",
-      "size": 618170,
-      "sha256": "bddced5703ed1da7db7d6bab1e451bbfc3d6ca163733413ad46e40f299675410",
+      "size": 540992,
+      "sha256": "6bcebab49e9f3e195d28852c1031b1081c0eed51a1d1185f6b1482cda45cce99",
       "builtin": false
     },
     {
@@ -1164,10 +1165,10 @@
       "proper": "先兆者",
       "sound": "ObsidianDestroyer",
       "clips": 10,
-      "duration_ms": 27202,
+      "duration_ms": 25798,
       "pack": "packs/U00P.dgpack",
-      "size": 359462,
-      "sha256": "c468f587827966ff8f6e41bf2d27147b88df5f288f1bfb064e10d3297406659a",
+      "size": 268086,
+      "sha256": "2b9782826f178525a7805cf41e61314f9d92a0853eb21c62fb39aaeafd446b33",
       "builtin": false
     },
     {
@@ -1176,10 +1177,10 @@
       "proper": "小小",
       "sound": "MountainGiant",
       "clips": 12,
-      "duration_ms": 20444,
+      "duration_ms": 19830,
       "pack": "packs/Ucrl.dgpack",
-      "size": 284193,
-      "sha256": "757b7bb8e441294a3a18ac028bd6005f8c2b04a9befb35bea552ec1720a9ed30",
+      "size": 126687,
+      "sha256": "cc9db9e4f8a62a1b32be68459c37bbf951b7b73f775aee65899c362236c1f299",
       "builtin": false
     },
     {
@@ -1188,10 +1189,10 @@
       "proper": "阿卡莎",
       "sound": "Demoness",
       "clips": 18,
-      "duration_ms": 30757,
+      "duration_ms": 30331,
       "pack": "packs/UC01.dgpack",
-      "size": 385350,
-      "sha256": "c5cc456a467d78779441f956d1d770580f1e846f3b239b56195234a027a6673a",
+      "size": 341952,
+      "sha256": "eafd321e136ad8b80b931f2da1c1cdb45cebe58fb28875f7fcb889017cc74e63",
       "builtin": false
     },
     {
@@ -1200,10 +1201,10 @@
       "proper": "马格纳斯",
       "sound": "Magnataur",
       "clips": 14,
-      "duration_ms": 15780,
+      "duration_ms": 15362,
       "pack": "packs/UC11.dgpack",
-      "size": 234003,
-      "sha256": "8edae18a9a9f769b9ca5e616c91da16e2ce7ab87922bd11c594905c5ff2e3d56",
+      "size": 134651,
+      "sha256": "f3e86fa42126be5121881fa9766ded6bfa118eec3097a1cebcd4c48f63de1292",
       "builtin": false
     },
     {
@@ -1212,10 +1213,10 @@
       "proper": "莱恩",
       "sound": "HeroLich",
       "clips": 22,
-      "duration_ms": 58328,
+      "duration_ms": 56669,
       "pack": "packs/UC18.dgpack",
-      "size": 697849,
-      "sha256": "86badba1deec227e398d399ae1db2313de963fd68014157269dff635d3e735eb",
+      "size": 633748,
+      "sha256": "07c33ce7ee43f612ac0a052ca0d7d52202c70bab535312b0da8a335f105da888",
       "builtin": false
     },
     {
@@ -1224,10 +1225,10 @@
       "proper": "路西法",
       "sound": "PitLord",
       "clips": 10,
-      "duration_ms": 23786,
+      "duration_ms": 21103,
       "pack": "packs/UC42.dgpack",
-      "size": 316879,
-      "sha256": "31fc1d1b28ba97ea236e829bc0cd0748137ae66e024391e34af5209bad081794",
+      "size": 207189,
+      "sha256": "c4b6de0138ec67c43602a4783529b677fddc4fa691b193643ade1c8b6a051a1e",
       "builtin": false
     },
     {
@@ -1236,10 +1237,10 @@
       "proper": "维萨吉",
       "sound": "KotoBeast",
       "clips": 10,
-      "duration_ms": 19029,
+      "duration_ms": 18687,
       "pack": "packs/UC60.dgpack",
-      "size": 258378,
-      "sha256": "923d47ec46092c8def6036d53549cc995e03a0e730b3c9892ce3a5cf69d9f26d",
+      "size": 213828,
+      "sha256": "41851f35063c04485401ce610a5f24023905285a1a2e79f698bd6331d85d8733",
       "builtin": false
     },
     {
@@ -1248,10 +1249,10 @@
       "proper": "克萝贝露丝",
       "sound": "Banshee",
       "clips": 20,
-      "duration_ms": 59093,
+      "duration_ms": 54274,
       "pack": "packs/UC76.dgpack",
-      "size": 705252,
-      "sha256": "3864a614cbd5a5267194d482724feea3dacbcae841c547a391436b800e70e00d",
+      "size": 606945,
+      "sha256": "5d40307adacbec1487b614ef2c8d443d76f7bcfa979e3f7d519060da78fc0b84",
       "builtin": false
     },
     {
@@ -1260,10 +1261,10 @@
       "proper": "斯拉达",
       "sound": "NagaRoyalGuard",
       "clips": 21,
-      "duration_ms": 60123,
+      "duration_ms": 59663,
       "pack": "packs/UC91.dgpack",
-      "size": 718900,
-      "sha256": "ac0c17bccca67e9768b0abc16d5d1c84b6216e4b51a8979a522c405507564a86",
+      "size": 667213,
+      "sha256": "4943507436ae8ac6baa560df8e96072f30882fd3ef7b9051135c2212f72e9843",
       "builtin": false
     },
     {
@@ -1272,10 +1273,10 @@
       "proper": "阿努伯瑟伦",
       "sound": "Nerubian",
       "clips": 12,
-      "duration_ms": 20787,
+      "duration_ms": 19734,
       "pack": "packs/Ubal.dgpack",
-      "size": 283539,
-      "sha256": "06567ec225ae77186b777f95bfd9dcd20e2e279d5f337650de17d819e77918d0",
+      "size": 173613,
+      "sha256": "c60d024af474b2d92f6f054b863bb4c7cfa45a3b6341eb702c2e44187641232f",
       "builtin": false
     },
     {
@@ -1284,10 +1285,10 @@
       "proper": "亚巴顿",
       "sound": "EvilArthas",
       "clips": 20,
-      "duration_ms": 33262,
+      "duration_ms": 32342,
       "pack": "packs/Udea.dgpack",
-      "size": 423069,
-      "sha256": "8c8c7f460f1b316633631b14aaadda09eb18169884dd376ee93f51e69644ea24",
+      "size": 365569,
+      "sha256": "fd31d5890d365af1fade50448249fea27cd814db23154a177578291c1b8ca7ff",
       "builtin": false
     },
     {
@@ -1296,10 +1297,10 @@
       "proper": "巴拉那",
       "sound": "Varimathras",
       "clips": 24,
-      "duration_ms": 68317,
+      "duration_ms": 66903,
       "pack": "packs/Udre.dgpack",
-      "size": 808881,
-      "sha256": "c9c0b1c6e957bc17777a76f91b9b3dfcad9a4088cdd7f87fbb29db0e550eccef",
+      "size": 746646,
+      "sha256": "cf5ca621a8590f5185d080b5a3fbd3ff46c3c41ae1bda87532da3c1132ebb289",
       "builtin": false
     },
     {
@@ -1308,10 +1309,10 @@
       "proper": "达克罗",
       "sound": "ObsidianStatue",
       "clips": 12,
-      "duration_ms": 33121,
+      "duration_ms": 32468,
       "pack": "packs/Uktl.dgpack",
-      "size": 409339,
-      "sha256": "952d2bbdb1166c68fa9b43484e3406f6e14956c61f8146f29294d39b62489afd",
+      "size": 217505,
+      "sha256": "136f7ecbd892850d6fcfa295f046eafd8b5b8ab3ba093882ecd3e635a9b674ef",
       "builtin": false
     },
     {
@@ -1320,10 +1321,10 @@
       "proper": "克尔苏加德",
       "sound": "KelThuzadLich",
       "clips": 17,
-      "duration_ms": 38163,
+      "duration_ms": 36429,
       "pack": "packs/Ulic.dgpack",
-      "size": 480586,
-      "sha256": "4ce9a1e4c0697eab39ba541abb8290554221e5d4b472593553839ae78b09a067",
+      "size": 410901,
+      "sha256": "0cd1c0f6a4df2985cd24640f2b2efd0b245cf901148d97707ba7c3b67fdabf87",
       "builtin": false
     },
     {
@@ -1332,10 +1333,10 @@
       "proper": "卡德尔．鹰眼,卡德尔．鹰眼,卡德尔．鹰眼,卡德尔．鹰眼,卡德尔．鹰眼,卡德尔．鹰眼,卡德尔．鹰眼,卡德尔．鹰眼,卡德尔．鹰眼,瓦希里．扎伊采夫",
       "sound": "Rifleman",
       "clips": 22,
-      "duration_ms": 43378,
+      "duration_ms": 43001,
       "pack": "packs/Usyl.dgpack",
-      "size": 527692,
-      "sha256": "81a3ce9caa65ed239e22462745cd85a6e9328f530de73b366522b3d6889563f9",
+      "size": 482286,
+      "sha256": "48fd15de7fb67c518b006b1bf81c7d8fe5a728663cb315a008a1c3976d481c3a",
       "builtin": false
     }
   ]
