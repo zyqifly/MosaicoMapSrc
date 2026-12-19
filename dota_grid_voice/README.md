@@ -2,8 +2,8 @@
 
 DotaGridVoice（Mosaico 四宫格 Dota 1 语音应用）的单英雄资源包，按需下载、可单独删除，节省设备 NAND 空间。
 
-- 索引：`index.json`（全部 110 个英雄，共 1909 条原声，42.3 MiB）
-- 单英雄包：`packs/<英雄ID>.dgpack`，内含 180×180 头像 JPEG + 该英雄全部 IMA ADPCM 原声（裁剪首尾静音，同英雄重复语音只存一份）+ clip 表 + 中文名
+- 索引：`index.json`（全部 110 个英雄，共 1841 条原声，36.1 MiB）
+- 单英雄包：`packs/<英雄ID>.dgpack`，内含 180×180 头像 JPEG + 该英雄全部 IMA ADPCM 原声（裁剪首尾静音，超过 5 秒的长语音已剔除，同英雄重复语音只存一份）+ clip 表 + 中文名
 - 内置默认四英雄：Opgh / Nfir / Nbbc / Hjai
 
 ## 下载地址
