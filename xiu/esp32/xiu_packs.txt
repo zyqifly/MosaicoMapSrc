@@ -13,5 +13,6 @@ pack=maps|ver=625a4b0e|req=0|size=10887966|sha256=625a4b0e6b8d320b56a6627c74a1a3
 pack=misc|ver=6be5f8ca|req=0|size=691258|sha256=6be5f8caf073f7a6c494ba6d8d038c6eabcdf3f86b69c5c26b55ce865363e3a7|crc=2a577c07|nblk=169|url=misc.pack|crc_url=misc.crc
 pack=pets|ver=8bcaca25|req=0|size=1094493|sha256=8bcaca252bbc364db47bee6067980a1b72bf66651b315a33847f6b5805e0f6a2|crc=6968b75c|nblk=268|url=pets.pack|crc_url=pets.crc
 pack=players|ver=410e0036|req=0|size=6139794|sha256=410e003630466fd0edf40ea4e2fcb55bdaccb651a8f04721043a4966b4c40c04|crc=12ddaecb|nblk=1499|url=players.pack|crc_url=players.crc
-pack=scenes|ver=91545534|req=0|size=31106285|sha256=91545534f089b162e247c3206cad0c96c52d3d3d87762b41d66d5cf30acbdc52|crc=1c33084c|nblk=7595|url=scenes.pack|crc_url=scenes.crc
-total=66507598
+pack=scenes1|ver=28dc892d|req=0|size=16590031|sha256=28dc892d86b0f292d3f0bc0e68cc3eacd8285bc20837e0f430f22840a0412290|crc=d121fb38|nblk=4051|url=scenes1.pack|crc_url=scenes1.crc
+pack=scenes2|ver=c54817fa|req=0|size=14516270|sha256=c54817fa86c079e46988f8b3453f8cb203f87328246fa8dbdd315cf775bb1083|crc=a34642f9|nblk=3545|url=scenes2.pack|crc_url=scenes2.crc
+total=66507614
