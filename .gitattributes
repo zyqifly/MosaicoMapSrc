@@ -4,3 +4,8 @@
 *.pak binary
 *.bin binary
 *.json -text
+
+# 西游分包：二进制与清单都不能被换行归一化
+*.pack binary
+*.crc binary
+xiu/esp32/xiu_packs.txt -text
