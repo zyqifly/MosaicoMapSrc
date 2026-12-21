@@ -1,0 +1,17 @@
+XIUGW1
+game=dreamxiyou
+channel=esp32
+version=20261221-1
+block=4096
+pack=base|ver=d21c4cb0|req=1|size=4002098|sha256=d21c4cb004e964ada3bc35209e42184d4251bdae6fce774d124d1ae0d1237505|crc=0162cef5|nblk=978|url=base.pack|crc_url=base.crc
+pack=avatars|ver=a877a9f9|req=0|size=332370|sha256=a877a9f9e97f6a8e295aab91f87a38d63f4d3cb0c9820b3f2e6264eeedf46743|crc=637f8abb|nblk=82|url=avatars.pack|crc_url=avatars.crc
+pack=beasts|ver=355056c4|req=0|size=4147641|sha256=355056c4e4144baa29aad20a2ac066977ae6ab7b11216821770e39805a6cf50f|crc=8667efec|nblk=1013|url=beasts.pack|crc_url=beasts.crc
+pack=enemies|ver=732c4dea|req=0|size=3685317|sha256=732c4deae1d037fcc9593503ec0a1f68af47f550fb29037782ef43c706ed994b|crc=4bbd8981|nblk=900|url=enemies.pack|crc_url=enemies.crc
+pack=fx|ver=93403b23|req=0|size=1161541|sha256=93403b233d33b59f68c7eb5b16ae8aa73e7e0483b82bc9e6c699a7c5aff5fa76|crc=ab38392e|nblk=284|url=fx.pack|crc_url=fx.crc
+pack=items|ver=f192c466|req=0|size=3258835|sha256=f192c466bb8dea6f87ba6d79b4d861384a0165ea547ba5caa595f475238ccec1|crc=bd998838|nblk=796|url=items.pack|crc_url=items.crc
+pack=maps|ver=625a4b0e|req=0|size=10887966|sha256=625a4b0e6b8d320b56a6627c74a1a3dcf88d92e8cddae80b0e730e922ba2d483|crc=03415273|nblk=2659|url=maps.pack|crc_url=maps.crc
+pack=misc|ver=6be5f8ca|req=0|size=691258|sha256=6be5f8caf073f7a6c494ba6d8d038c6eabcdf3f86b69c5c26b55ce865363e3a7|crc=2a577c07|nblk=169|url=misc.pack|crc_url=misc.crc
+pack=pets|ver=8bcaca25|req=0|size=1094493|sha256=8bcaca252bbc364db47bee6067980a1b72bf66651b315a33847f6b5805e0f6a2|crc=6968b75c|nblk=268|url=pets.pack|crc_url=pets.crc
+pack=players|ver=410e0036|req=0|size=6139794|sha256=410e003630466fd0edf40ea4e2fcb55bdaccb651a8f04721043a4966b4c40c04|crc=12ddaecb|nblk=1499|url=players.pack|crc_url=players.crc
+pack=scenes|ver=91545534|req=0|size=31106285|sha256=91545534f089b162e247c3206cad0c96c52d3d3d87762b41d66d5cf30acbdc52|crc=1c33084c|nblk=7595|url=scenes.pack|crc_url=scenes.crc
+total=66507598
