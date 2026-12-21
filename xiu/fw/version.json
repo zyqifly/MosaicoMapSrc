@@ -1,0 +1,9 @@
+{
+  "channel": "esp32",
+  "game": "dreamxiyou",
+  "version": "20261221-1228",
+  "file": "xiu.bin",
+  "size": 5081056,
+  "sha256": "50cf87fc74b8a51f9bf02b589843e86e48044ce9ff12fe960aaaf81e7953c774",
+  "note": "multi-pack NAND + jsDelivr manifest + 4KB block CRC"
+}
